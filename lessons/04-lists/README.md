@@ -101,6 +101,33 @@ We can get a section of a list (called a _slice_) using `list[start:stop]`. Just
 4. Every other month, starting from January.
 5. All the months in reverse order.
 
+**Task 3:** For each slice below, predict what it will give. Then check your predictions using interactive mode. Some of them might surprise you! [Solution](solutions/task3_predict_slices.md)
+```python
+letters = ["a", "b", "c", "d", "e", "f", "g", "h"]
+
+letters[2:5]
+letters[:-2]
+letters[-3:-1]
+letters[1::3]
+letters[4:5]
+letters[6:100]
+letters[5:2]
+letters[::-3]
+```
+
+**Task 4:** A teacher wants to split their class into groups of four for a project. Using a `for` loop and slicing, write a program that prints each group on its own line, like this:
+```
+Group 1: ['Ada', 'Alan', 'Grace', 'Tim']
+Group 2: ['Margaret', 'Linus', 'Guido', 'Barbara']
+Group 3: ['Dennis', 'Katherine']
+```
+
+The last group will be smaller if the class doesn't divide exactly into fours. Your program should still work if you change `group_size` or add more pupils to the list. Hint: `range(0, len(pupils), group_size)` gives the index of the first pupil in each group. [Solution](solutions/task4_groups.py)
+```python
+pupils = ["Ada", "Alan", "Grace", "Tim", "Margaret", "Linus", "Guido", "Barbara", "Dennis", "Katherine"]
+group_size = 4
+```
+
 ## Looping over lists
 In [Lesson 3](../03-loops), we saw that we can use a `for` loop to go through each item in a list:
 ```python
@@ -130,21 +157,21 @@ print(squares)  # prints [1, 4, 9, 16, 25]
 
 Python also has some built-in functions that work on lists of numbers: `sum`, `min`, `max` and `sorted` (which gives back a _new_, sorted copy of the list, rather than sorting the original).
 
-**Task 3:** The list below contains the maximum daily temperatures (in °C) in London during one week. Without using `sum`, `min` or `max`, use a `for` loop to work out the total, the mean, the highest and the lowest temperature. Then check your answers using `sum`, `min` and `max`. [Solution](solutions/task3_temperatures.py)
+**Task 5:** The list below contains the maximum daily temperatures (in °C) in London during one week. Without using `sum`, `min` or `max`, use a `for` loop to work out the total, the mean, the highest and the lowest temperature. Then check your answers using `sum`, `min` and `max`. [Solution](solutions/task5_temperatures.py)
 ```python
 temperatures = [18.2, 21.5, 19.8, 23.1, 25.4, 22.0, 17.6]
 ```
 
-**Task 4:** A _linear search_ looks through a list one item at a time until it finds what it's looking for. Write a program that asks the user for a name and searches the list below for it. If the name is in the list, print its index; otherwise, print a message saying it wasn't found. Don't use `in` or `.index` — the point is to write the search yourself! [Solution](solutions/task4_linear_search.py)
+**Task 6:** A _linear search_ looks through a list one item at a time until it finds what it's looking for. Write a program that asks the user for a name and searches the list below for it. If the name is in the list, print its index; otherwise, print a message saying it wasn't found. Don't use `in` or `.index` — the point is to write the search yourself! [Solution](solutions/task6_linear_search.py)
 ```python
 names = ["Ada", "Alan", "Grace", "Tim", "Margaret", "Linus", "Guido"]
 ```
 
-**Task 5:** Write a program that asks the user to enter numbers one at a time, stopping when they type `done`. Store the numbers in a list, then print: how many numbers were entered, their mean, and all the numbers that were above the mean. [Solution](solutions/task5_above_average.py)
+**Task 7:** Write a program that asks the user to enter numbers one at a time, stopping when they type `done`. Store the numbers in a list, then print: how many numbers were entered, their mean, and all the numbers that were above the mean. [Solution](solutions/task7_above_average.py)
 
-**Task 6:** Write a program that creates a reversed copy of a list _without_ using `.reverse()`, `reversed` or `[::-1]`. Hint: start with an empty list and loop over the original list. [Solution](solutions/task6_reverse.py)
+**Task 8:** Write a program that creates a reversed copy of a list _without_ using `.reverse()`, `reversed` or `[::-1]`. Hint: start with an empty list and loop over the original list. [Solution](solutions/task8_reverse.py)
 
-**Task 7:** Write a program that takes the list below and creates a new list containing each item only once (i.e. removes the duplicates), keeping the items in the same order. [Solution](solutions/task7_remove_duplicates.py)
+**Task 9:** Write a program that takes the list below and creates a new list containing each item only once (i.e. removes the duplicates), keeping the items in the same order. [Solution](solutions/task9_remove_duplicates.py)
 ```python
 colours = ["red", "blue", "red", "green", "blue", "blue", "yellow", "red"]
 ```
@@ -176,9 +203,9 @@ Earlier, I mentioned that many languages use _arrays_, which have a fixed size, 
 
 Python lists are dynamic. Behind the scenes, a list is stored in a block of memory with some spare space at the end. When you `.append` an item, Python normally just puts it in the spare space, which is very quick. But when the spare space runs out, Python has to find a new, bigger block of memory and copy every item across to it, which takes longer. (Python makes the new block quite a bit bigger each time, so this doesn't happen very often.) We'll meet another dynamic data structure, the _linked list_, in [Lesson 18](../18-linked-lists).
 
-**⭐ Task 8:** Write a lottery program. The computer should pick 6 _different_ random numbers between 1 and 59 (don't use `random.sample` — use a `while` loop and `in` to avoid picking the same number twice). The user should then enter 6 numbers. Print the computer's numbers (sorted), the user's numbers, and how many numbers the user matched. [Solution](solutions/task8_lottery.py)
+**⭐ Task 10:** Write a lottery program. The computer should pick 6 _different_ random numbers between 1 and 59 (don't use `random.sample` — use a `while` loop and `in` to avoid picking the same number twice). The user should then enter 6 numbers. Print the computer's numbers (sorted), the user's numbers, and how many numbers the user matched. [Solution](solutions/task10_lottery.py)
 
-**⭐ Task 9:** Write a program that finds the _second_ largest number in a list without sorting it and without using `max`. Can you do it by looping over the list only once? Make sure it works for lists like `[5, 5, 3]` (where the answer should be `3`). [Solution](solutions/task9_second_largest.py)
+**⭐ Task 11:** Write a program that finds the _second_ largest number in a list without sorting it and without using `max`. Can you do it by looping over the list only once? Make sure it works for lists like `[5, 5, 3]` (where the answer should be `3`). [Solution](solutions/task11_second_largest.py)
 
 ---
 [← Previous: Lesson 3](../03-loops) | [Contents](../../README.md) | [Next: Lesson 5 →](../05-2d-lists)
