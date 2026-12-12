@@ -153,7 +153,7 @@ print(grid.sum(axis=0))  # the sum of each column: [5 7 9]
 
 You can find these examples in [`examples/numpy_basics.py`](examples/numpy_basics.py).
 
-**Task 4:** Using the temperatures from [Lesson 4](../04-lists) Task 3 (below), use numpy (and no loops!) to: [Solution](solutions/task4_numpy_temperatures.py)
+**Task 4:** Using the temperatures from [Lesson 4](../04-lists) Task 5 (below), use numpy (and no loops!) to: [Solution](solutions/task4_numpy_temperatures.py)
 1. Find the mean, highest and lowest temperatures.
 2. Convert all the temperatures to Fahrenheit.
 3. Count how many days were warmer than 20 °C.

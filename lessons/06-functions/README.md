@@ -106,7 +106,7 @@ def sphere_surface_area(radius):
 
 **Task 6:** Write the following functions, each of which takes a list as a parameter. Test each of them with a few different lists. [Solution](solutions/task6_list_functions.py)
 1. `mean(numbers)`: returns the mean of a list of numbers.
-2. `linear_search(items, target)`: returns the index of `target` in `items`, or `-1` if it isn't there. (Look back at [Lesson 4](../04-lists) Task 4 if you need a reminder.)
+2. `linear_search(items, target)`: returns the index of `target` in `items`, or `-1` if it isn't there. (Look back at [Lesson 4](../04-lists) Task 6 if you need a reminder.)
 3. `count_above(numbers, threshold)`: returns how many numbers in the list are greater than `threshold`.
 
 **Task 7:** Functions are great for breaking big programs up into small, understandable pieces. Re-write your noughts and crosses game from [Lesson 5](../05-2d-lists) so that it uses the functions below. The main part of your program should then be quite short! The starter code in [`exercises/noughts_and_crosses.py`](exercises/noughts_and_crosses.py) will get you started. [Solution](solutions/task7_noughts_and_crosses.py)
